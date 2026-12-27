@@ -60,8 +60,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
     <antlr4.version>4.13.0</antlr4.version>
-    <jackson.databind.version>2.13.4.2</jackson.databind.version>
-    <jackson.version>2.15.0</jackson.version>
+    <jackson.version>2.18.13</jackson.version>
     <junit.version>4.13.1</junit.version>
 
     <main.class />
@@ -91,7 +90,7 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-databind</artifactId>
-      <version>${jackson.databind.version}</version>
+      <version>${jackson.version}</version>
     </dependency>
 
     <dependency>
